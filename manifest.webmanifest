@@ -1,0 +1,16 @@
+{
+  "name": "Мой день",
+  "short_name": "Мой день",
+  "description": "Ежедневные задачи и ударный режим",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050b0b",
+  "theme_color": "#050b0b",
+  "lang": "ru",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
